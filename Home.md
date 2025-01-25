@@ -11,8 +11,7 @@ Thats It!
 
 ## Making A Connection
 
-OwlTree.Unity's primary interface is the `UnityConnection` component. You can about UnityConnections in detail [here](). Create a new empty gameobject,
-and attach a `UnityConnection` to it, then make it a prefab. 
+OwlTree.Unity's primary interface is the `UnityConnection` component. To start off create a new empty gameobject, and attach a `UnityConnection` to it, then make it a prefab. 
 
 ![unityconnection](https://github.com/user-attachments/assets/3379e4fe-310c-42d6-a74c-5a85d981ef69)
 

@@ -3,6 +3,8 @@
 Add-on that provides OwlTree support for Unity. This includes the latest OwlTree version,
 as well as other add-ons that will provide extra utility within Unity.
 
+OwlTree is a framework which exists outside of Unity. Read the primary framework documentation [here](https://github.com/CaptainToTo/owl-tree/wiki) to gain a better understanding of the full suite of tools available to you.
+
 ## Set-Up
 
 To add OwlTree to your Unity project, download the latest unity package [here](https://github.com/CaptainToTo/owl-tree-unity/releases/download/v0.2.0/OwlTree-Unity-v0.2.0.unitypackage), and import it into your project.

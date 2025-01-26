@@ -80,4 +80,6 @@ connection.OnGameObejctSpawn.AddListener(...);
 connection.OnGameObjectDespawn.AddListener(...);
 ```
 
-## 
+## Simulation Loop
+
+UnityConnections execute received RPCs in `FixedUpdate`. This means that if you send an RPC every frame in `Update`, the callee will be executing all of them, one after another, in the same `FixedUpdate` tick. If you are sending continuous state updates, such as position, rotation, or timers, call the RPC in `FixedUpdate` instead.

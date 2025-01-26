@@ -1,6 +1,6 @@
 # UnityConnections
 
-The UnityConnection component wraps OwlTree's core Connection class, and has much of the same interface. You can read about how to use a Connection [here](https://github.com/CaptainToTo/owl-tree/wiki/Connections).
+The UnityConnection component wraps OwlTree's core Connection class, and has much of the same interface. You can read more about Connections [here](https://github.com/CaptainToTo/owl-tree/wiki/Connections).
 
 One key difference between using a UnityConnection and a normal Connection, is how they are started. To start a UnityConnection, call the `Connect()` method, and optionally provide a `UnityConnection.Args` object. Normally, this object will be gotten from a `ConnectionArgs` scriptable object.
 
@@ -25,7 +25,7 @@ If no args object is provided, then the connection will instead use the `Connect
 
 ## Prefab Spawning
 
-The other major feature UnityConnection adds is the ability to synchronously spawn prefabs. This requires any prefab you plan to spawn synchronously to be in the `Prefabs` list in the args passed to the connection. The order of the list matters. Prefabs can then be managed synchronously, similarly to how NetworkObjects are spawned and despawned. 
+Separate from NetworkObject spawning, UnityConnection adds the ability to synchronously spawn prefabs. This requires any prefab you plan to spawn synchronously to be in the `Prefabs` list in the args passed to the connection. The order of the list matters, and should be the same across all applications. Synchronously spawned gameobjects can then be managed by the session authority. 
 
 ```cs
 using OwlTree;
@@ -60,7 +60,7 @@ public class ConnectionCallbacks : Monobehaviour
 }
 ```
 
-A gameobject that's been spawned through the connection will always have a `NetworkGameObject` component attach to it, with a unique `GameObjectId` that can be used to identify the object across clients. These gameobjects can be retrieved using the `<GameObjectId, NetworkGameObject>` map:
+A gameobject that's been spawned through the connection will always have a `NetworkGameObject` component attach to it, with a unique `GameObjectId` that can be used to identify the object across clients. You can read more about NetworkGameObjects [here](). These gameobjects can be retrieved using the `<GameObjectId, NetworkGameObject>` map:
 
 ```cs
 NetworkGameObject netObj = connection.Maps.Get(gameObjectId);
@@ -79,3 +79,5 @@ UnityConnections have two more events for gameobject spawning and despawning, wh
 connection.OnGameObejctSpawn.AddListener(...);
 connection.OnGameObjectDespawn.AddListener(...);
 ```
+
+## 

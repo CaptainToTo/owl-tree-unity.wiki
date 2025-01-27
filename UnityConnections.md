@@ -60,7 +60,7 @@ public class ConnectionCallbacks : Monobehaviour
 }
 ```
 
-A gameobject that's been spawned through the connection will always have a `NetworkGameObject` component attach to it, with a unique `GameObjectId` that can be used to identify the object across clients. You can read more about NetworkGameObjects [here](). These gameobjects can be retrieved using the `<GameObjectId, NetworkGameObject>` map:
+A gameobject that's been spawned through the connection will always have a `NetworkGameObject` component attach to it, with a unique `GameObjectId` that can be used to identify the object across clients. You can read more about NetworkGameObjects [here](https://github.com/CaptainToTo/owl-tree-unity/wiki/NetworkGameObjects). These gameobjects can be retrieved using the `<GameObjectId, NetworkGameObject>` map:
 
 ```cs
 NetworkGameObject netObj = connection.Maps.Get(gameObjectId);

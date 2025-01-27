@@ -13,6 +13,7 @@ In the below example, an enemy nest is responsible for managing enemies it contr
 ```cs
 namespace Game.Enemies
 {
+    // drives game logic
     public class EnemyNest : NetworkBehaviour
     {
         // enemies reference stats about their nest to drive decision making
@@ -39,7 +40,7 @@ namespace Game.Enemies
                 enemy.nest = this;
         }
         
-        // initialization specific to multiplayer, spawns add attaches netcode
+        // initialization specific to multiplayer, spawns and attaches netcode
         private EnemyNestNetcode _netcode = null;
         public override void OnSpawn()
         {
@@ -87,7 +88,8 @@ namespace Game.Enemies
             OnGoalChange?.Invoke(CurGoal);
         }
     }
-
+    
+    // synchronizes state
     public class EnemyNestNetcode : NetworkObject
     {
         private EnemyNest _component = null;

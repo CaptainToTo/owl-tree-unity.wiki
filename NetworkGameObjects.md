@@ -33,7 +33,7 @@ public class MyScript : MonoBehaviour
     void Start()
     {
         // will always be called, invoked after OnSpawn()
-        // use to initialize single-player specific things based on the value of IsActive
+        // use to initialize single-player specific things based on whether OnSpawn was invoked
     }
     
     // subscribe to NetworkGameObject's OnDespawn event in inspector

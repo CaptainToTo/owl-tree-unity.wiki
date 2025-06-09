@@ -7,7 +7,7 @@ OwlTree is a framework which exists outside of Unity. Read the primary framework
 
 ## Set-Up
 
-To add OwlTree to your Unity project, download the latest unity package [here](https://github.com/CaptainToTo/owl-tree-unity/releases/download/v0.2.0/OwlTree-Unity-v0.2.0.unitypackage), and import it into your project.
+To add OwlTree to your Unity project, download the latest unity package [here](https://github.com/CaptainToTo/owl-tree-unity/releases), and import it into your project.
 
 Thats It!
 

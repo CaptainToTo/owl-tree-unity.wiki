@@ -16,7 +16,7 @@ NetworkGameObject obj = connection.Maps.Get(id);
 NetworkGameObjects also provide `OnSpawn` and `OnDespawn` unity events. These are similar to Unity's `Awake()` and `OnDestroy()` methods, but are attach to network events. This means you can have separate initialization and clean-up logic for whether a gameobject is networked on not.
 
 ```cs
-public class MyScript : MonoBehaviour
+public class MyScript : NetworkBehaviour
 {
     void Awake()
     {

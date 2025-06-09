@@ -29,6 +29,12 @@ public class MyScript : MonoBehaviour
         // will only be called if instantiated by a connection, initialize multiplayer specific things
         // invoked after Awake()
     }
+
+    void Start()
+    {
+        // will always be called, invoked after OnSpawn()
+        // use to initialize single-player specific things based on the value of IsActive
+    }
     
     // subscribe to NetworkGameObject's OnDespawn event in inspector
     public void OnDespawn(NetworkGameObject obj)

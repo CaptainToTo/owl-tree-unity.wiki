@@ -6,9 +6,9 @@ NetworkBehaviours do not require a networked condition. The getters will simply 
 
 # NetworkObjects
 
-In order to create Remote Procedure Calls (RPCs), OwlTree's primary method of sending state within a session, you will need to create `NetworkObject`s. OwlTree promotes the separation of game logic from netcode. This means that objects containing game logic (Network and MonoBehaviours) should not depend on netcode (NetworkObjects) to operate.
+In order to create Remote Procedure Calls (RPCs), OwlTree's primary method of sending state within a session, you will need to create `NetworkObject`s. This means that objects containing game logic (Network and MonoBehaviours) will be separate from netcode (NetworkObjects).
 
-In the below example, an enemy nest is responsible for managing enemies it controls. Game logic is handled by the NetworkBehaviour in a way that can run locally without having to set up a networked session. The netcode NetworkObject then subscribes to various events the enemy nest invokes in order to synchronize state across clients.
+In the below example, an enemy nest is responsible for managing enemies it controls. Game logic is handled by the NetworkBehaviour. The netcode NetworkObject then subscribes to various events the enemy nest invokes in order to synchronize state across clients.
 
 ```cs
 namespace Game.Enemies
